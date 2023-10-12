@@ -1,0 +1,3 @@
+Welcome to the wayfire-plugins-extra wiki!
+
+Refer to the [[Configuration]] page for information about each plugin and its available options.
