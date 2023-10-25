@@ -1,6 +1,11 @@
 There is an error on the Raspberry Pi Bookworm build of wayfire so that there is no `wayfire.pc` file at `/usr/share/pkgconfig/`
-this means wayfire-plugins extra cannot be built, to fix this,
-copy `/usr/lib/aarch64-linux-gnu/pkgconfig/wayfire.pc` to `/usr/share/pkgconfig/wayfire.pc`    
+this means wayfire-plugins extra cannot be built. To fix this,
+add the `.pc` file to the `PKG_CONFIG_PATH`: 
+
+```sh
+export PKG_CONFIG_PATH=/usr/lib/aarch64-linux-gnu/pkgconfig/:$PKG_CONFIG_PATH
+```
+
 and install `libwlroots-dev` and `libwf-config-dev`
 ```
 sudo apt install libwlroots-dev libwf-config-dev
