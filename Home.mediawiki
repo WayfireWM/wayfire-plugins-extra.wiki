@@ -1,5 +1,5 @@
 Welcome to the wayfire-plugins-extra wiki!
 
-Refer to the [[Configuration]] page for information about each plugin and its available options.
-
-Refer to the [[Raspberry Pi]] page for building on Raspberry Pi.
+* [[Bindings available by default]]
+* [[Configuration]]
+* [[Raspberry Pi|Building on Raspberry Pi]]
