@@ -18,6 +18,7 @@
   - [hinge](#hinge)
   - [keycolor](#keycolor)
   - [mag](#mag)
+  - [obs](#obs)
   - [showrepaint](#showrepaint)
   - [view-shot](#view-shot)
   - [water](#water)
@@ -636,6 +637,41 @@ Zoom level.
 Type: `int`.
 
 The default is **75**.
+
+### `obs`
+
+A plugin to change the opacity, brightness and saturation of windows using ipc scripts.
+
+Defined in:
+
+- [`metadata/obs.xml`](https://github.com/WayfireWM/wayfire-plugins-extra/blob/master/metadata/obs.xml)
+- [`src/obs.cpp`](https://github.com/WayfireWM/wayfire-plugins-extra/blob/master/src/obs.cpp)
+
+#### options
+
+There are no options for the opacity, brightness and saturation plugin. Instead, this plugin can be controlled by other plugins or via ipc script.
+
+#### usage
+
+The obs plugin applies a shader on views using values provided to it. The API is such that the caller can specify the opacity, brightness or saturation value, and a transition animation duration, for a specific view id. This allows writing scripts to achieve custom functionality. Enable the ipc, ipc-rules and obs plugins to use the scripts. ipc should be the first plugin in the config file core plugin list.
+
+#### scripts
+
+Defined in:
+
+- [`ipc-scripts/set-obs-effect.py`](https://github.com/WayfireWM/wayfire-plugins-extra/blob/master/ipc-scripts/set-obs-effect.py)
+
+Usage: `./set-obs-effect.py <app-id> <effect> <value> <duration>`
+
+Example: `cd ipc-scripts; ./set-obs-effect.py foot opacity 0.75 1000`
+
+The example sets opacity for any views matching foot app-id to 0.75 with an animation duration of 1 second.
+
+- [`ipc-scripts/trailfocus.py`](https://github.com/WayfireWM/wayfire-plugins-extra/blob/master/ipc-scripts/trailfocus.py)
+
+Usage: `./trailfocus.py`
+
+Example: `cd ipc-scripts; ./trailfocus.py`
 
 ### `showrepaint`
 
