@@ -558,7 +558,7 @@ The default is nil.
 
 Toggles ghost on the active window so clicks fall through to what is below.
 
-Type: `Toggles the active window being click-through to whatever is below.`.
+Type: `activator`.
 
 The default is nil.
 
