@@ -14,8 +14,8 @@
   - [focus-steal-prevent](#focus-steal-prevent)
   - [follow-focus](#follow-focus)
   - [force-fullscreen](#force-fullscreen)
-  - [hide-cursor](#hide-cursor)
   - [ghost](#ghost)
+  - [hide-cursor](#hide-cursor)
   - [keycolor](#keycolor)
   - [mag](#mag)
   - [obs](#obs)
@@ -512,31 +512,6 @@ Type: `double`.
 
 The default is **0.0**.
 
-### `hide-cursor`
-
-A plugin to toggle hiding of the mouse cursor.
-
-Defined in:
-
-- [`metadata/hide-cursor.xml`](https://github.com/WayfireWM/wayfire-plugins-extra/blob/master/metadata/hide-cursor.xml)
-- [`src/hide-cursor.cpp`](https://github.com/WayfireWM/wayfire-plugins-extra/blob/master/src/hide-cursor.cpp)
-
-#### `hide_delay`
-
-The delay in ms before the plugin will hide the cursor. The cursor is shown again when cursor motion happens.
-
-Type: `int`.
-
-The default is **2000**.
-
-#### `toggle`
-
-Toggles hide mouse cursor.
-
-Type: `activator`.
-
-The default is **&lt;super&gt; &lt;ctrl&gt; KEY_H**.
-
 ### `ghost`
 
 A plugin to make windows click-through to what is beneath.
@@ -561,6 +536,31 @@ Toggles ghost on the active window so clicks fall through to what is below.
 Type: `activator`.
 
 The default is nil.
+
+### `hide-cursor`
+
+A plugin to toggle hiding of the mouse cursor.
+
+Defined in:
+
+- [`metadata/hide-cursor.xml`](https://github.com/WayfireWM/wayfire-plugins-extra/blob/master/metadata/hide-cursor.xml)
+- [`src/hide-cursor.cpp`](https://github.com/WayfireWM/wayfire-plugins-extra/blob/master/src/hide-cursor.cpp)
+
+#### `hide_delay`
+
+The delay in ms before the plugin will hide the cursor. The cursor is shown again when cursor motion happens.
+
+Type: `int`.
+
+The default is **2000**.
+
+#### `toggle`
+
+Toggles hide mouse cursor.
+
+Type: `activator`.
+
+The default is **&lt;super&gt; &lt;ctrl&gt; KEY_H**.
 
 ### `keycolor`
 
