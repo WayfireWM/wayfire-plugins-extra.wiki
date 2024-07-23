@@ -15,7 +15,7 @@
   - [follow-focus](#follow-focus)
   - [force-fullscreen](#force-fullscreen)
   - [hide-cursor](#hide-cursor)
-  - [hinge](#hinge)
+  - [ghost](#ghost)
   - [keycolor](#keycolor)
   - [mag](#mag)
   - [obs](#obs)
@@ -537,38 +537,30 @@ Type: `activator`.
 
 The default is **&lt;super&gt; &lt;ctrl&gt; KEY_H**.
 
-### `hinge`
+### `ghost`
 
-A plugin to disable and enable keyboard pointer inputs based on the current hinge angle. Given a filename, this plugin reads an int32 from it. This value should be in degrees, so from 0 to 360.
+A plugin to make windows click-through to what is beneath.
 
 Defined in:
 
-- [`metadata/hinge.xml`](https://github.com/WayfireWM/wayfire-plugins-extra/blob/master/metadata/hinge.xml)
-- [`src/hinge.cpp`](https://github.com/WayfireWM/wayfire-plugins-extra/blob/master/src/hinge.cpp)
+- [`metadata/ghost.xml`](https://github.com/WayfireWM/wayfire-plugins-extra/blob/master/metadata/ghost.xml)
+- [`src/ghost.cpp`](https://github.com/WayfireWM/wayfire-plugins-extra/blob/master/src/ghost.cpp)
 
-#### `filename`
+#### `ghost_match`
 
-The name of the sensor device.
+Automatically sets the matched windows to be ghosted.
 
 Type: `string`
 
-The default is **/sys/bus/iio/devices/iio:device1/in_angl0_raw**.
+The default is nil.
 
-#### `flip_degree`
+#### `ghost_toggle`
 
-Inputs are disabled when the sensed degree is greater than the set Flip Degree.
+Toggles ghost on the active window so clicks fall through to what is below.
 
-Type: `int`.
+Type: `Toggles the active window being click-through to whatever is below.`.
 
-The default is **180**.
-
-#### `poll_freq`
-
-The delay between sensor readings in ms.
-
-Type: `int`.
-
-The default is **200**.
+The default is nil.
 
 ### `keycolor`
 
