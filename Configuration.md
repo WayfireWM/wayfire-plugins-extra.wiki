@@ -671,6 +671,24 @@ The resize argument tells the pin-view plugin to resize the view to the output s
 
 The ws_x and ws_y arguments are optional. If supplied, moves the view to the workspace x,y. Otherwise, the view is shown on all workspaces.
 
+#### scripts
+
+Defined in:
+
+- [`ipc-scripts/pin-view.py`](https://github.com/WayfireWM/wayfire-plugins-extra/blob/master/ipc-scripts/pin-view.py)
+
+Usage: `./ipc-scripts/pin-view.py <view-id> <layer> <resize> [ws_x [ws_y]]`
+
+Examples:
+
+`./ipc-scripts/pin-view.py 15 "background" true`
+
+`./ipc-scripts/pin-view.py 15 "background" true 1 0`
+
+`./ipc-scripts/pin-view.py 15 "background" false`
+
+`./ipc-scripts/unpin-view.py 15`
+
 ### `showrepaint`
 
 A plugin to show repainted areas on the screen.
