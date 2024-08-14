@@ -272,36 +272,7 @@ The default is **&lt;ctrl&gt; &lt;super&gt; KEY_UP**.
 
 ### `background-view`
 
-A plugin to provide a view as a background.
-
-Defined in:
-
-- [`metadata/background-view.xml`](https://github.com/WayfireWM/wayfire-plugins-extra/blob/master/metadata/background-view.xml)
-- [`src/background-view.cpp`](https://github.com/WayfireWM/wayfire-plugins-extra/blob/master/src/background-view.cpp)
-
-#### `app_id`
-
-Must match command application identifier.
-
-Type: `string`.
-
-The default is **mpv**.
-
-#### `command`
-
-Command to run. Must also set `app_id` to match for plugin to affect view.
-
-Type: `string`.
-
-The default is **mpv --loop=inf**.
-
-#### `file`
-
-File (optional). Appended to command.
-
-Type: `string`
-
-The default is nil.
+Deprecated: Replaced by [pin-view](#pin-view) plugin to allow multiple views on different workspaces and other options.
 
 #### `inhibit-input`
 
@@ -664,6 +635,41 @@ The example sets opacity for any views matching foot app-id to 0.75 with an anim
 Usage: `./trailfocus.py`
 
 Example: `cd ipc-scripts; ./trailfocus.py`
+
+### `pin-view`
+
+A plugin to modify a view's layer and workspace.
+
+Defined in:
+
+- [`metadata/pin-view.xml`](https://github.com/WayfireWM/wayfire-plugins-extra/blob/master/metadata/pin-view.xml)
+- [`src/pin-view.cpp`](https://github.com/WayfireWM/wayfire-plugins-extra/blob/master/src/pin-view.cpp)
+
+#### options
+
+There are no options for the pin-view plugin. Instead, this plugin can be controlled via ipc scripts.
+
+#### usage
+
+The pin-view plugin has two functions, pin-view(view-id: int, layer: string, resize: bool[, ws_x: int[, ws_y: int]]) and unpin-view(view-id: int).
+
+The view-id argument can be found with wf-info or with a script selecting app-id to find view-id(s).
+
+The layer argument can be one of the following:
+```
+"background"
+"bottom"
+"workspace"
+"top"
+"unmanaged"
+"overlay"
+"lock"
+```
+if layer is not found, view will be placed on top layer.
+
+The resize argument tells the pin-view plugin to resize the view to the output size ("true") or do not resize at all ("false").
+
+The ws_x and ws_y arguments are optional. If supplied, moves the view to the workspace x,y. Otherwise, the view is shown on all workspaces.
 
 ### `showrepaint`
 
