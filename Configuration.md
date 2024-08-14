@@ -19,6 +19,7 @@
   - [keycolor](#keycolor)
   - [mag](#mag)
   - [obs](#obs)
+  - [pin-view](#pin-view)
   - [showrepaint](#showrepaint)
   - [view-shot](#view-shot)
   - [water](#water)
