@@ -625,6 +625,10 @@ Defined in:
 
 - [`ipc-scripts/set-obs-effect.py`](https://github.com/WayfireWM/wayfire-plugins-extra/blob/master/ipc-scripts/set-obs-effect.py)
 
+Required:
+
+Install [pywayfire](https://pypi.org/project/wayfire/) with pip.
+
 Usage: `./set-obs-effect.py <app-id> <effect> <value> <duration>`
 
 Example: `cd ipc-scripts; ./set-obs-effect.py foot opacity 0.75 1000`
@@ -677,6 +681,10 @@ The ws_x and ws_y arguments are optional. If supplied, moves the view to the wor
 Defined in:
 
 - [`ipc-scripts/pin-view.py`](https://github.com/WayfireWM/wayfire-plugins-extra/blob/master/ipc-scripts/pin-view.py)
+
+Required:
+
+Install [pywayfire](https://pypi.org/project/wayfire/) with pip.
 
 Usage: `./ipc-scripts/pin-view.py <view-id> <layer> <resize> [ws_x [ws_y]]`
 
