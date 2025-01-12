@@ -11,6 +11,7 @@
   - [background-view](#background-view)
   - [bench](#bench)
   - [crosshair](#crosshair)
+  - [extra-animations](#extra-animations)
   - [focus-steal-prevent](#focus-steal-prevent)
   - [follow-focus](#follow-focus)
   - [force-fullscreen](#force-fullscreen)
@@ -334,6 +335,53 @@ Line width of crosshair.
 Type: `int`.
 
 The default is **2**.
+
+### `extra-animations`
+
+A plugin that implements additional wayfire animations. This plugin requires animate plugin to be enabled.
+
+Defined in:
+
+- [`metadata/extra-animations.xml`](https://github.com/WayfireWM/wayfire-plugins-extra/blob/master/metadata/extra-animations.xml)
+- [`src/extra-animations/`](https://github.com/WayfireWM/wayfire-plugins-extra/blob/master/src/extra-animations/)
+
+Animation types and options:
+
+#### Blinds
+
+#### `blinds_duration`
+
+Sets the duration for the blinds animation in milliseconds.
+
+#### `blinds_strip_height`
+
+Height of each blinds strip in pixels.
+
+#### Helix
+
+#### `helix_duration`
+
+Sets the duration for the helix animation in milliseconds.
+
+#### `helix_rotations`
+
+Number of rotations for the helix animation.
+
+#### `helix_strip_height`
+
+Height of each helix strip in pixels.
+
+#### Shatter
+
+#### `shatter_duration`
+
+Sets the duration for the shatter animation in milliseconds.
+
+#### Vortex
+
+#### `vortex_duration`
+
+Sets the duration for the vortex animation in milliseconds.
 
 ### `focus-steal-prevent`
 
