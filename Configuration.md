@@ -408,6 +408,8 @@ Type: `string`.
 
 The default is **none**.
 
+Example: `deny_focus_views = app_id is "view-app-id"`
+
 #### `timeout`
 
 A timer will be reset to the timeout (in ms) on every keystroke. If the timer is active when another window would normally gain focus, the focus is reset to the window that is accepting input.
