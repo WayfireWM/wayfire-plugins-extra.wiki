@@ -971,3 +971,13 @@ Type: `color`.
 
 The default is **1 1 1 1**.
 
+#### `names`
+
+To set a workspace name, use the following option format: `<output-name>_workspace_#N = Name`. Here, replace `<output-name>` with the name of the output. For example, typically on laptops, the inbuilt screen will be `eDP-1`. `#N` will be replaced with the workspace number, with the top-left workspace in the grid being numbered as 1.
+
+```
+[workspace-names]
+eDP-1_workspace_3 = Foo3
+```
+
+The default name will be `Workspace #N`
