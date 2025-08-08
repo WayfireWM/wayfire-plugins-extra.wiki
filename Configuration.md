@@ -340,6 +340,10 @@ The default is **2**.
 
 A plugin that implements additional wayfire animations. This plugin requires animate plugin to be enabled.
 
+When animate and extra-animations plugins are enabled, open and close animations options include:
+
+`blinds`, `helix`, `shatter`, `vortex`, `melt`
+
 Defined in:
 
 - [`metadata/extra-animations.xml`](https://github.com/WayfireWM/wayfire-plugins-extra/blob/master/metadata/extra-animations.xml)
