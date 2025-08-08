@@ -383,6 +383,16 @@ Sets the duration for the shatter animation in milliseconds.
 
 Sets the duration for the vortex animation in milliseconds.
 
+#### Melt
+
+#### `melt_duration`
+
+Sets the duration for the melt animation in milliseconds.
+
+#### `melt_distortion_factor`
+
+Distortion factor for melt animation.
+
 ### `focus-steal-prevent`
 
 A plug to prevent focus stealing.
