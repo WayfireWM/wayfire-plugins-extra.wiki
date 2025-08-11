@@ -977,6 +977,14 @@ Type: `bool`.
 
 The default is **false**.
 
+#### `show_option_values`
+
+Display option values instead of names, when `show_option_names` is enabled.
+
+Type: `bool`.
+
+The default is **false**.
+
 #### `text_color`
 
 Text color.
