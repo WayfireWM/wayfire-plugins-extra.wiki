@@ -1,4 +1,4 @@
-# Configuration options
+## # # Configuration options
 
 **Table of contents**
 
@@ -343,6 +343,9 @@ A plugin that implements additional wayfire animations. This plugin requires ani
 When animate and extra-animations plugins are enabled, open and close animations options include:
 
 `blinds`, `helix`, `shatter`, `vortex`, `melt`
+
+Extra-animations can't be configured via wcm, as it requires manually editing the config file. `wayfire.ini`
+Example: ```open_animation = vortex```
 
 Defined in:
 
