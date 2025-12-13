@@ -425,6 +425,10 @@ Adjusts the flame height.
 
 Adjusts the flame dithering. The options are `softest`, `soft`, `normal` and `hard`. Softest uses the least gpu resources while Hard uses the most.
 
+#### `burn_flame_color`
+
+Sets the flame color.
+
 ### `focus-steal-prevent`
 
 A plug to prevent focus stealing.
