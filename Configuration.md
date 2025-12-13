@@ -342,10 +342,13 @@ A plugin that implements additional wayfire animations. This plugin requires ani
 
 When animate and extra-animations plugins are enabled, open and close animations options include:
 
-`blinds`, `helix`, `shatter`, `vortex`, `melt`
+`blinds`, `helix`, `shatter`, `vortex`, `melt`, `burn`
 
-Extra-animations can't be configured via wcm, as it requires manually editing the config file. `wayfire.ini`
+Extra-animations can't be selected via wcm, as it requires manually editing the config file. `wayfire.ini`
+
 Example: ```open_animation = vortex```
+
+However, the animation settings in the extra animations plugin can be configured via wcm.
 
 Defined in:
 
@@ -399,6 +402,28 @@ Sets the duration for the melt animation in milliseconds.
 #### `melt_distortion_factor`
 
 Distortion factor for melt animation.
+
+#### Burn
+
+#### `burn_duration`
+
+Sets the duration for the burn animation in milliseconds.
+
+#### `burn_flame_speed`
+
+Adjusts the flame flicker speed.
+
+#### `burn_flame_width`
+
+Adjusts the flame width.
+
+#### `burn_flame_height`
+
+Adjusts the flame height.
+
+#### `burn_flame_smoothness`
+
+Adjusts the flame dithering. The options are `softest`, `soft`, `normal` and `hard`. Softest uses the least gpu resources while Hard uses the most.
 
 ### `focus-steal-prevent`
 
