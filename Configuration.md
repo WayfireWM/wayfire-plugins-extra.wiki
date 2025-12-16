@@ -431,13 +431,15 @@ Sets the flame color.
 
 #### Magic Carpet
 
-#### `carpet_duration`
+#### `carpet_roll_duration`
 
 Sets the duration for the magic carpet animation in milliseconds.
 
-#### `carpet_direction`
+#### `carpet_roll_direction`
 
 From which side to unroll the carpet for the open animation. The opposite direction will be used on close animation.
+
+Note: This is an integer option which means when editing the configuration file, the options are 0, 1, 2 and 3 for `left`, `right`, `top` and `bottom`, respectively.
 
 ### `focus-steal-prevent`
 
