@@ -342,7 +342,7 @@ A plugin that implements additional wayfire animations. This plugin requires ani
 
 When animate and extra-animations plugins are enabled, open and close animations options include:
 
-`blinds`, `helix`, `shatter`, `vortex`, `melt`, `burn`
+`blinds`, `helix`, `shatter`, `vortex`, `melt`, `burn`, `carpet`
 
 Extra-animations can't be selected via wcm, as it requires manually editing the config file. `wayfire.ini`
 
@@ -428,6 +428,16 @@ Adjusts the flame dithering. The options are `softest`, `soft`, `normal` and `ha
 #### `burn_flame_color`
 
 Sets the flame color.
+
+#### Magic Carpet
+
+#### `carpet_duration`
+
+Sets the duration for the magic carpet animation in milliseconds.
+
+#### `carpet_direction`
+
+From which side to unroll the carpet for the open animation. The opposite direction will be used on close animation.
 
 ### `focus-steal-prevent`
 
